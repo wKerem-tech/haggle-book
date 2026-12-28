@@ -1,0 +1,12 @@
+{
+  "key.category.haggle-book.main": "Haggle Book",
+  "key.haggle-book.open": "Open the haggle book",
+  "haggle-book.title": "Haggle Book",
+  "haggle-book.search": "Item, enchantment or price...",
+  "haggle-book.empty": "No trades found. Talk to a villager and its trades are written down.",
+  "haggle-book.sold": "sold out",
+  "haggle-book.stop": "Clear arrow",
+  "haggle-book.other": "in %s",
+  "haggle-book.level": "%s, level %s",
+  "haggle-book.traders": "%s traders"
+}

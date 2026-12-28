@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "haggle-book-test",
+  "version": "1.0.0",
+  "name": "Haggle Book play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.hagglebook.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "haggle-book": "*"
+  }
+}

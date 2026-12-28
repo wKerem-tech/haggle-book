@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "haggle-book",
+  "version": "${version}",
+  "name": "Haggle Book",
+  "description": "Writes down every villager trade you see, so you can look up who sells Mending and for how much.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/haggle-book",
+    "sources": "https://github.com/wKerem-tech/haggle-book",
+    "issues": "https://github.com/wKerem-tech/haggle-book/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/haggle-book/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.hagglebook.HaggleBook"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "key.category.haggle-book.main": "Pazarlık Defteri",
+  "key.haggle-book.open": "Pazarlık defterini aç",
+  "haggle-book.title": "Pazarlık Defteri",
+  "haggle-book.search": "Eşya, büyü veya ödeme...",
+  "haggle-book.empty": "Takas bulunamadı. Bir köylüyle konuş, takasları yazılır.",
+  "haggle-book.sold": "tükendi",
+  "haggle-book.stop": "Oku kaldır",
+  "haggle-book.other": "%s içinde",
+  "haggle-book.level": "%s, seviye %s",
+  "haggle-book.traders": "%s tüccar"
+}
