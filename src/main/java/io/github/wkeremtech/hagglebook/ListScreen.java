@@ -108,14 +108,14 @@ public abstract class ListScreen extends Screen {
         minecraft.setScreen(parent);
     }
 
-    private final class Rows extends ObjectSelectionList<Entry> {
+    private final class Rows extends ObjectSelectionList<Line> {
         Rows(Minecraft mc, int width, int height, int y) {
             super(mc, width, height, y, 28);
         }
 
         void fill(List<Row> rows) {
             double scroll = scrollAmount();
-            replaceEntries(rows.stream().map(Entry::new).toList());
+            replaceEntries(rows.stream().map(Line::new).toList());
             setScrollAmount(scroll);
         }
 
@@ -125,10 +125,10 @@ public abstract class ListScreen extends Screen {
         }
     }
 
-    private final class Entry extends ObjectSelectionList.Entry<Entry> {
+    private final class Line extends ObjectSelectionList.Entry<Line> {
         private final Row row;
 
-        Entry(Row row) {
+        Line(Row row) {
             this.row = row;
         }
 
