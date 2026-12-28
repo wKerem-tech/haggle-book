@@ -4,6 +4,8 @@
 
 Writes down every villager trade you see, so you can look up who sells Mending and for how much.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Open a villager once and all its trades are written down, with prices, level and where it stands.
